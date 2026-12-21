@@ -13,8 +13,8 @@ body {
   border-radius: 12px;
 }
 
-/* Intentional issue: HTML uses .primary-btn, but CSS expects .action-btn */
-.action-btn {
+/* Apply styling to the primary button */
+.primary-btn {
   background: #222;
   color: white;
   border: none;
@@ -24,6 +24,7 @@ body {
   font-size: 24px;
 }
 
-.action-btn:hover {
+/* Change button opacity when hovering */
+.primary-btn:hover {
   opacity: 0.8;
 }
